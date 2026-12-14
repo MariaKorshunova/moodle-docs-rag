@@ -1,0 +1,17 @@
+{
+  "corpus": "MoodleDocs 4.5 — quiz creation, question bank, question types and quiz reporting",
+  "document_count": 26,
+  "source_language": "en",
+  "moodle_version": "4.5",
+  "original_site": "https://docs.moodle.org/405/en/",
+  "mirror_collection": "https://wimski.org/docs/",
+  "mirror_archive_url": "https://wimski.org/docs/download/405_en.zip",
+  "mirror_archive_last_modified": "Fri, 10 Oct 2025 09:33:37 GMT",
+  "collected_at_utc": "2026-12-11T14:53:14+00:00",
+  "acquisition": "Exact HTML members extracted from the Wimski offline MoodleDocs 4.5 English ZIP; original member CRCs validated. Local filenames only were renamed. Direct online HTTP fetch and MediaWiki export returned a Cloudflare challenge.",
+  "license": "GNU GPL, unless otherwise noted in individual documents",
+  "license_reference": "https://moodledev.io/general/license",
+  "mirror_acknowledgement": "Offline Moodle Docs Packages (c) 2006 onward Antonio Vicent and Eloy Lafuente; article authors identified by the history links on individual pages.",
+  "assets": "HTML documents only. Images, CSS and JavaScript files from the mirror are not separately included.",
+  "note": "This is an offline snapshot, not a fresh crawl of the live site. Some hyperlinks already point to hashed local filenames due to the upstream offline packaging; mirror_link_map.json resolves links within the chosen corpus."
+}

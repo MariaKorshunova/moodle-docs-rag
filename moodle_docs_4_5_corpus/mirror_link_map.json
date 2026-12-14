@@ -1,0 +1,132 @@
+{
+  "99b12b1a87d3b423884d190b62eeafdb.html": {
+    "doc_id": "D01",
+    "relative_path": "raw_html/D01_Quiz_activity.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_activity"
+  },
+  "e045eb246bddb7a32183bd6b868f395e.html": {
+    "doc_id": "D02",
+    "relative_path": "raw_html/D02_Quiz_settings.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_settings"
+  },
+  "db2f18819382850bb252426ce0f8a0a7.html": {
+    "doc_id": "D03",
+    "relative_path": "raw_html/D03_Building_Quiz.html",
+    "source_url": "https://docs.moodle.org/405/en/Building_Quiz"
+  },
+  "2482da4da3aa7d9d6688eb7a427657d9.html": {
+    "doc_id": "D04",
+    "relative_path": "raw_html/D04_Using_Quiz.html",
+    "source_url": "https://docs.moodle.org/405/en/Using_Quiz"
+  },
+  "10c3852af6f53da8ab1ebeb057fe65fc.html": {
+    "doc_id": "D05",
+    "relative_path": "raw_html/D05_Quiz_FAQ.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_FAQ"
+  },
+  "b912022b0065a2f09b58c2cd90384220.html": {
+    "doc_id": "D06",
+    "relative_path": "raw_html/D06_Question_bank.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_bank"
+  },
+  "56e5cb61919029ccfa9ab7fe63efb819.html": {
+    "doc_id": "D07",
+    "relative_path": "raw_html/D07_Question_categories.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_categories"
+  },
+  "fb3957256468777b145fc29a1ca8ec04.html": {
+    "doc_id": "D08",
+    "relative_path": "raw_html/D08_Question_contexts.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_contexts"
+  },
+  "02f692494b631d1ce265831e587e0e8b.html": {
+    "doc_id": "D09",
+    "relative_path": "raw_html/D09_Question_permissions.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_permissions"
+  },
+  "90401498bbfa5af1aad7aa2060e4839c.html": {
+    "doc_id": "D10",
+    "relative_path": "raw_html/D10_Import_questions.html",
+    "source_url": "https://docs.moodle.org/405/en/Import_questions"
+  },
+  "3c073548914ca159a3739be7fc327acd.html": {
+    "doc_id": "D11",
+    "relative_path": "raw_html/D11_Export_questions.html",
+    "source_url": "https://docs.moodle.org/405/en/Export_questions"
+  },
+  "d3195b656db822b197e2d47211e0ef63.html": {
+    "doc_id": "D12",
+    "relative_path": "raw_html/D12_GIFT_format.html",
+    "source_url": "https://docs.moodle.org/405/en/GIFT_format"
+  },
+  "10868431ba4abe2638cb11bfb1cb657b.html": {
+    "doc_id": "D13",
+    "relative_path": "raw_html/D13_Moodle_XML_format.html",
+    "source_url": "https://docs.moodle.org/405/en/Moodle_XML_format"
+  },
+  "824ea1c83ea986bec970d8c60c4fb1c6.html": {
+    "doc_id": "D14",
+    "relative_path": "raw_html/D14_Question_types.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_types"
+  },
+  "5c239912d62178e2cf103eaa2db1dc75.html": {
+    "doc_id": "D15",
+    "relative_path": "raw_html/D15_Question_behaviours.html",
+    "source_url": "https://docs.moodle.org/405/en/Question_behaviours"
+  },
+  "40bc70212b66abf781dcdac2300d27ed.html": {
+    "doc_id": "D16",
+    "relative_path": "raw_html/D16_Multiple_Choice_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Multiple_Choice_question_type"
+  },
+  "a18894153921417d7573b76441ad9b3a.html": {
+    "doc_id": "D17",
+    "relative_path": "raw_html/D17_Embedded_Answers_(Cloze)_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Embedded_Answers_(Cloze)_question_type"
+  },
+  "ad7dfabe0362fff5f375c00a4eaae39a.html": {
+    "doc_id": "D18",
+    "relative_path": "raw_html/D18_Numerical_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Numerical_question_type"
+  },
+  "3ba385b35e1c10a9dea9eb5347314b69.html": {
+    "doc_id": "D19",
+    "relative_path": "raw_html/D19_Short-Answer_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Short-Answer_question_type"
+  },
+  "ac805ce218e768b03b269bfc49d51a35.html": {
+    "doc_id": "D20",
+    "relative_path": "raw_html/D20_Calculated_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Calculated_question_type"
+  },
+  "5a35fc042cd66e4fcfa403b0c602c4c0.html": {
+    "doc_id": "D21",
+    "relative_path": "raw_html/D21_Essay_question_type.html",
+    "source_url": "https://docs.moodle.org/405/en/Essay_question_type"
+  },
+  "82d9bf4238cafdfbd8e232a4f6b52641.html": {
+    "doc_id": "D22",
+    "relative_path": "raw_html/D22_Quiz_reports.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_reports"
+  },
+  "a8033af5edabacd543ac4b7204f523d9.html": {
+    "doc_id": "D23",
+    "relative_path": "raw_html/D23_Quiz_grades_report.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_grades_report"
+  },
+  "4460d6a49521118b2f67dcd72df285dc.html": {
+    "doc_id": "D24",
+    "relative_path": "raw_html/D24_Quiz_responses_report.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_responses_report"
+  },
+  "a01bbce15f150be713975d98c63f6938.html": {
+    "doc_id": "D25",
+    "relative_path": "raw_html/D25_Quiz_statistics_report.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_statistics_report"
+  },
+  "25ced47dbaa5fa94a74f23392db93246.html": {
+    "doc_id": "D26",
+    "relative_path": "raw_html/D26_Quiz_manual_grading_report.html",
+    "source_url": "https://docs.moodle.org/405/en/Quiz_manual_grading_report"
+  }
+}
