@@ -1,0 +1,40 @@
+{"question_id":"Q001","query":"I’m writing instructions for a practice quiz. With the default settings, can students go back to earlier questions, and when will they see their scores and feedback?"}
+{"question_id":"Q002","query":"The quiz has no closing date. I set the correct answers to appear only after it closes. A student submitted yesterday. Why is the answer key still hidden?"}
+{"question_id":"Q003","query":"I can randomise the first part of the exam, but the second is a sequence of dependent steps. How do I keep just the second part in order?"}
+{"question_id":"Q004","query":"A student is taking a quiz with autosave enabled. If Moodle detects a lost internet connection, what will the student see and what will they be asked to do?"}
+{"question_id":"Q005","query":"I typed a grade directly into the gradebook. A better quiz retake no longer updates it. How can I restore updates from the quiz?"}
+{"question_id":"Q006","query":"Can I use the built-in quiz settings to block final submission as long as even one question is unanswered?"}
+{"question_id":"Q007","query":"I deleted a bank question that a quiz still uses. Is the database record gone, and how can I find it in the list again?"}
+{"question_id":"Q008","query":"I want to delete a category along with its contents. What happens to the questions, and what if this is the last category in its context?"}
+{"question_id":"Q009","query":"A teacher cannot see any question categories in a particular context. What permission condition would hide all of them?"}
+{"question_id":"Q010","query":"A role has moodle/question:editall but lacks moodle/question:editmine. Does the user need a separate grant to edit their own questions in that context?"}
+{"question_id":"Q011","query":"An imported answer has a nonstandard percentage. Which Match grades option rejects the question with an error, and which one substitutes the closest allowed value?"}
+{"question_id":"Q012","query":"I’m editing a quiz and need an XML file for just one question from a large category. Where is the download command for that item?"}
+{"question_id":"Q013","query":"I’m writing a GIFT item. Which markers distinguish feedback on a particular answer choice from general feedback for the whole question?"}
+{"question_id":"Q014","query":"My Moodle XML generator leaves a blank line before the declaration and puts the opening quiz tag on the same line as the declaration. How should the file start for import?"}
+{"question_id":"Q015","query":"Students need to place markers on a map. Which question type keeps the target areas invisible to them?"}
+{"question_id":"Q016","query":"A student disputes their CBM score. Why did a wrong answer at the highest confidence level earn −2 instead of zero?"}
+{"question_id":"Q017","query":"A student ticked three boxes in a multiple-answer question worth +50%, −50% and −50% respectively. What percentage of the available mark will they get for this item?"}
+{"question_id":"Q018","query":"I’m moving a numeric answer from GIFT to a Cloze blank. The range 48..52 fails. How do I express the same range as a value and tolerance?"}
+{"question_id":"Q019","query":"A physics question accepts 7300 W with a tolerance of 200 W. What multiplier should I set for kW, and what tolerance will apply in that unit?"}
+{"question_id":"Q020","query":"For a standard Short Answer question, I want the input box in the middle of a sentence. How many underscores do I need at the gap?"}
+{"question_id":"Q021","query":"A calculated question evaluates to 200. With tolerance set to 0.5, why is 250 accepted under Relative but rejected under Nominal?"}
+{"question_id":"Q022","query":"Students need to record an oral response directly in the editor for an Essay question. Which response format provides the audio and video recording buttons?"}
+{"question_id":"Q023","query":"I need to adjust a mark that Moodle awarded automatically. How can I include those questions in the manual grading report?"}
+{"question_id":"Q024","query":"My quiz is pinned to question version 2, but the bank now has version 3. Which version will regrading use with this setting and with Always latest?"}
+{"question_id":"Q025","query":"Students got different random items in the same quiz slot. In the Responses report, what can I display alongside their answers to check what each student saw and what the key was?"}
+{"question_id":"Q026","query":"I’m checking whether the random variants of an exam item are equally difficult. Which rows and statistic should I compare, and what would be a warning sign?"}
+{"question_id":"Q027","query":"The first attempts were submitted while the whole quiz was accidentally set to Manual grading. I’ve switched to Deferred feedback. Will the old attempts now be marked automatically?"}
+{"question_id":"Q028","query":"A student belongs to two groups with time limits of 45 and 60 minutes for the same quiz. How long do they get without a user override, and what if I set a personal limit of 50 minutes?"}
+{"question_id":"Q029","query":"A category has eight questions. Two are still Draft and the rest are Ready. I already put one of the Ready questions in the quiz as a fixed item. How many more random questions can I draw from this category, and why?"}
+{"question_id":"Q030","query":"I’m duplicating a quiz within the same course for another cohort. I want to edit the copied questions independently. Where should I store the originals before duplicating, and how do I reach that context in the bank?"}
+{"question_id":"Q031","query":"All courses in a department sit in one course category. What is the narrowest shared context for their questions, and which capability should I check there if an author cannot import items?"}
+{"question_id":"Q032","query":"I’m moving an illustrated question bank using built-in export and will edit the embedded HTML by hand. Which export format keeps the images, and how should I wrap HTML fragments before reimporting?"}
+{"question_id":"Q033","query":"I need a multiple choice field, a short text response and a number field inside a single passage. Which quiz question type fits, and can I later import it from the question bank into a Lesson?"}
+{"question_id":"Q034","query":"I added four hints to an Interactive with multiple tries question. If the student keeps getting it wrong and redo is off, how many responses can they submit, and how can I see the entire sequence in Responses?"}
+{"question_id":"Q035","query":"A low Discrimination index is highlighted in red. Does that prove the answer key is wrong, and how can I preview the effect of a corrected key without changing students’ marks?"}
+{"question_id":"Q036","query":"I’m correcting the key for a shared question. Which bank column tells me how many quizzes use it? If it shows 4 and all have attempts, how many quizzes must I regrade separately?"}
+{"question_id":"Q037","query":"While reviewing a submitted quiz, a student sees the bottom half of an answer tile in grey. Which question type does that denote on review, and how is its mark displayed and counted while grading is pending?"}
+{"question_id":"Q038","query":"I’m converting matching questions from GIFT to Moodle XML. What is the minimum number of pairs in each source item, and which XML element should wrap each pair?"}
+{"question_id":"Q039","query":"Two calculated items share a wildcard. What two conditions must hold for synchronisation between the items, and will the value carry over to a retake with Each attempt builds on the last set to Yes?"}
+{"question_id":"Q040","query":"I’m generating a Short Answer item in Moodle XML. My zero-credit catch-all * matches even correct answers. Which tag should I repeat for alternatives, and why does the wildcard position matter?"}
